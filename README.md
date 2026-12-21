@@ -1,1 +1,3 @@
-# hello-github
+# 你好，我是洋芋
+汽车工程专业大一学生，目标找工作。
+正在学习：高等数学、机械制图、C语言、编程GitHub# hello-github
